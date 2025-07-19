@@ -19,6 +19,3 @@ The goal of this project is to investigate the structure of the Iris dataset thr
 The Iris dataset contains 150 samples from three species of Iris (setosa, versicolor, and virginica), with four features per sample: sepal length, sepal width, petal length, and petal width. This data is one of the earliest sets still in use, it was described by Sir Ronald Fisher, and collected from the Gaspé Peninsula in Quebec, Canada.
 
 # Navigation
-
----
-This material was completed as part of CISC 271 and CISC 371 at Queen's University.
