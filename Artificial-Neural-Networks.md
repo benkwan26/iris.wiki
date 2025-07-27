@@ -17,18 +17,18 @@ This network is trained using steepest descent with a fixed step size, an approa
 ## Methods
 
 1. Steepest Descent
-- Iterate over weight updates using gradients
-- Use a fixed learning rate (step size)
-- Stop training after a set number of iterations or based on convergence
+   - Iterate over weight updates using gradients
+   - Use a fixed learning rate (step size)
+   - Stop training after a set number of iterations or based on convergence
 
 2. Gradient Calculation via Backpropagation
-- Gradient of the loss with respect to each weight
-- Partial derivatives through the chain rule
-- Efficient computation through vectorization where possible
+   - Gradient of the loss with respect to each weight
+   - Partial derivatives through the chain rule
+   - Efficient computation through vectorization where possible
 
 3. Training and Evaluation
-- Confusion matrix to compare predicted vs actual class labels
-- Optionally, decision boundaries can be visualized to assess separability
+   - Confusion matrix to compare predicted vs actual class labels
+   - Optionally, decision boundaries can be visualized to assess separability
 
 # Results and Visualizations
 
