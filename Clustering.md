@@ -22,7 +22,7 @@ This script clusters the Iris dataset using k-means clustering applied to petal 
 4. Visualization
    * Uses red for class 0 and blue for class 1.
    * Plots data points, centroids, and the midpoint between them.
-   * Computes the **midpoint** and the **direction vector** between centroids.
+   * Computes the midpoint and the direction vector between centroids.
    * Adds an arrow from the midpoint toward Class 1 centroid.
 
 5. Separating Hyperplane Calculation
@@ -35,3 +35,6 @@ This script clusters the Iris dataset using k-means clustering applied to petal 
    * Identifies misclassified points.
    * Circles misclassified observations in magenta on the plot.
 
+![alt text](https://github.com/benkwan26/iris/blob/main/figures/clustering.png "Iris setosa data")
+
+Figure 1: The visualization uses red to represent class 0 and blue for class 1, clearly distinguishing the two clusters. It plots the data points along with the centroids and highlights the midpoint between them. The script computes both the midpoint and the direction vector connecting the centroids, which provides insight into the cluster separation. Additionally, an arrow is drawn from the midpoint pointing toward the Class 1 centroid, visually indicating the direction from one cluster center to the other.
