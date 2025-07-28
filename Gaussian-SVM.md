@@ -15,3 +15,6 @@ This script demonstrates the use of Support Vector Machines (SVM's) with a Gauss
 * Fits an SVM using a Gaussian kernel.
 * Computes and plots the nonlinear decision boundary for the binary classification.
 
+![alt text](https://github.com/benkwan26/iris/blob/main/figures/gaussian-svm.png "gaussian svm")
+
+Figure 1: Visualization of SVM classification using a Gaussian kernel on various datasets. The scatter plot of the data points coloured by class label, with the SVM decision boundary overlaid as a black contour line representing the zero-level decision score. The boundary separates the two classes based on the learned non-linear decision surface.
