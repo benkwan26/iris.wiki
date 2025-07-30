@@ -1,3 +1,4 @@
+# Overview
 This page documents a MATLAB implementation of a single artificial neuron (logistic regression model) used to classify data from a two-dimensional feature space. The model uses gradient-based optimization to learn the best separating hyperplane between two classes and visualizes both classification results and the learned decision boundary.
 
 # Code Summary
