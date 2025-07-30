@@ -1,3 +1,4 @@
+# Overview
 This code demonstrates the application of Linear Discriminant Analysis (LDA) using MATLAB to distinguish between two classes: Setosa and all remaining data. LDA is a supervised dimensionality reduction technique that identifies a linear combination of features that best separates multiple classes. The process is applied to both sepal and petal measurements (length and width), with comparisons to K-means clustering to illustrate differences between supervised and unsupervised approaches. Additionally, classification thresholds are explored using the resulting LDA scores.
 
 # Key Steps
