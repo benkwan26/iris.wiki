@@ -20,8 +20,9 @@ The Iris dataset contains 150 samples from three species of Iris (setosa, versic
 
 # Navigation
 * [Artificial Neural Networks](https://github.com/benkwan26/iris/wiki/Artificial-Neural-Networks)
-* [Clustering](https://github.com/benkwan26/iris/wiki/Artificial-Neural-Networks)
-* [Kernel PCA](https://github.com/benkwan26/iris/wiki/Artificial-Neural-Networks)
-* [K-Means](https://github.com/benkwan26/iris/wiki/Artificial-Neural-Networks)
-* [Linear Discriminant Analysis](https://github.com/benkwan26/iris/wiki/Artificial-Neural-Networks)
-* [Single Artificial Neuron](https://github.com/benkwan26/iris/wiki/Artificial-Neural-Networks)
+* [Clustering](https://github.com/benkwan26/iris/wiki/Clustering)
+* [Gaussian SVM](https://github.com/benkwan26/iris/wiki/Gaussian-SVM)
+* [Kernel PCA](https://github.com/benkwan26/iris/wiki/Kernel-PCA)
+* [K-Means](https://github.com/benkwan26/iris/wiki/K%E2%80%90Means)
+* [Linear Discriminant Analysis](https://github.com/benkwan26/iris/wiki/Linear-Discriminant-Analysis)
+* [Single Artificial Neuron](https://github.com/benkwan26/iris/wiki/Single-Artificial-Neuron)
